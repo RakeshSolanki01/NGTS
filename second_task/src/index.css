@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+
+
+/* optional custom css */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}  
+
+@keyframes slideAndRotate {
+  0% {
+    transform: translateX(100%) rotateX(0deg);
+  }
+  100% {
+    transform: translateX(-100%) rotateX(360deg);
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Utility class */
+.animate-spin-slow {
+  animation: spin-slow 40s linear infinite;
+}
